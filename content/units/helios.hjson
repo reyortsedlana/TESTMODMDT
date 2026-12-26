@@ -1,24 +1,25 @@
 name: Helios
 description: A test helicopter
 health: 150
+envRequired: 1
+envEnabled: 1
 targetAir: true
 targetGround: true
 type: flying
 flying: true
 lowAltitude: true
 faceTarget: true
-groundLayer: 30
 shadowElevation: 0.1
-drag: 0.01
-speed: 3
-rotateSpeed: 2
-accel: 0.05
+drag: 0.2
+speed: 2
+rotateSpeed: 3
+accel: 0.2
 engineSize: 0
-hitSize: 16
-databaseTag: Air
+hitSize: 8
+databaseTag: air-unit
 itemCapacity: 10
 loopSound: loopDifferential
-loopSoundVolume: 0.8
+loopSoundVolume: 0.5
 /* ALL credits go to the exoprosopa 
 team for these rotors. without 
 them this is impossible */
@@ -47,8 +48,8 @@ weapons: [
         rotate: false
         bullet: {
           shootEffect: none
-          splashDamage: 15
-          splashDamageRadius: 44
+          splashDamage: 5
+          splashDamageRadius: 8
           pierceBuilding: true
           hitEffect: none
           despawnEffect: none
@@ -56,7 +57,7 @@ weapons: [
           hittable: false
           knockback: 1.5
           lifetime: 1
-          damage: 10
+          damage: 1
           }
         parts: [
           {

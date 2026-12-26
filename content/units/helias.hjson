@@ -1,0 +1,115 @@
+name: Helias
+description: Another test helicopter
+health: 250
+armor: 5
+envRequired: 1
+envEnabled: 1
+targetAir: true
+targetGround: true
+type: flying
+flying: true
+lowAltitude: true
+faceTarget: true
+shadowElevation: 0.2
+drag: 0.15
+speed: 2.2
+rotateSpeed: 3.5
+accel: 0.25
+engineSize: 0
+hitSize: 16
+databaseTag: air-unit
+itemCapacity: 20
+loopSound: loopDifferential
+loopSoundVolume: 1
+weapons: [
+    {
+        name: helios-rotor
+        reload: 20
+        x: 0
+        y: 10
+        shootX: 0
+        shootY: 0
+        recoil: 0
+        shootSound: none
+        ejectEffect: none
+        alwaysShooting: true
+        controllable: false
+        aiControllable: false
+        autoTarget: false
+        predictTarget: false
+        useAttackRange: false
+        alternate: false
+        showStatSprite: false
+        display: false
+        top: true
+        mirror: false
+        rotate: false
+        bullet: {
+          shootEffect: none
+          splashDamage: 10
+          splashDamageRadius: 16
+          pierceBuilding: true
+          hitEffect: none
+          despawnEffect: none
+          smokeEffect: none
+          hittable: false
+          knockback: 1.5
+          lifetime: 1
+          damage: 4
+          }
+        parts: [
+          {
+            x: 0
+            y: 0
+            moveRot: -500
+            type: regionPart
+            progress: reload
+            outline: false
+            suffix: -blur
+            layer: 116
+          }
+       ]
+    }
+    {
+        name: helias-weapon
+        reload: 30
+        x: 14
+        y: 16
+        shootX: 0
+        shootY: 6
+        recoil: 3
+        shootSound: shootMissile
+        ejectEffect: casing2
+        predictTarget: true
+        useAttackRange: true
+        alternate: true
+        inaccuracy: 20
+        top: false
+        mirror: true
+        rotate: false
+        shoot: {
+            shots: 3
+            shotDelay: 5
+        }
+        bullet: {
+         type: MissileBulletType
+         width: 5
+         height: 5
+         homingPower: 0.1
+         homingDelay: 20
+         homingRange: 40
+         shootEffect: shootSmallSmoke
+         splashDamage: 20
+         splashDamageRadius: 20
+         pierceBuilding: false
+         hitEffect: flakExplosion
+         despawnEffect: flakExplosion
+         trailInterval: 0.1
+         trailEffect: missileTrail
+         hittable: true
+         lifetime: 40
+         speed: 4 
+         damage: 50
+          }
+    }
+]
