@@ -1,8 +1,8 @@
 name: Helios
 description: A test helicopter
 health: 150
-envRequired: 1
-envEnabled: 1
+strafePenalty: 0.4
+controller: FlyingFollowAI
 targetAir: true
 targetGround: true
 type: flying
@@ -10,14 +10,14 @@ flying: true
 lowAltitude: true
 faceTarget: true
 shadowElevation: 0.1
-drag: 0.2
-speed: 2
+drag: 0.075
+speed: 1.5
 rotateSpeed: 3
 accel: 0.2
 engineSize: 0
 hitSize: 8
-databaseTag: "air-unit"
 databaseCategory: "unit"
+databaseTag: air-unit
 itemCapacity: 10
 loopSound: loopDifferential
 loopSoundVolume: 0.5
