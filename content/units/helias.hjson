@@ -1,7 +1,7 @@
 name: Helias
 description: Another test helicopter
-health: 250
-armor: 5
+health: 550
+armor: 2
 envRequired: 1
 envEnabled: 1
 targetAir: true
@@ -16,8 +16,9 @@ speed: 2.2
 rotateSpeed: 3.5
 accel: 0.25
 engineSize: 0
-hitSize: 16
-databaseTag: air-unit
+hitSize: 13
+databaseTag: "air-unit"
+databaseCategory: "unit"
 itemCapacity: 20
 loopSound: loopDifferential
 loopSoundVolume: 1
@@ -26,7 +27,7 @@ weapons: [
         name: helios-rotor
         reload: 20
         x: 0
-        y: 10
+        y: 2
         shootX: 0
         shootY: 0
         recoil: 0
@@ -72,14 +73,14 @@ weapons: [
     }
     {
         name: helias-weapon
-        reload: 30
-        x: 14
-        y: 16
+        reload: 40
+        x: 2
+        y: 3
         shootX: 0
-        shootY: 6
-        recoil: 3
+        shootY: 3
+        recoil: 2
         shootSound: shootMissile
-        ejectEffect: casing2
+        ejectEffect: casing1
         predictTarget: true
         useAttackRange: true
         alternate: true
@@ -89,14 +90,14 @@ weapons: [
         rotate: false
         shoot: {
             shots: 3
-            shotDelay: 5
+            shotDelay: 7
         }
         bullet: {
          type: MissileBulletType
          width: 5
          height: 5
          homingPower: 0.1
-         homingDelay: 20
+         homingDelay: 10
          homingRange: 40
          shootEffect: shootSmallSmoke
          splashDamage: 20
@@ -106,10 +107,12 @@ weapons: [
          despawnEffect: flakExplosion
          trailInterval: 0.1
          trailEffect: missileTrail
+         trailLength: 0.8
+         trailWidth: 0.8
          hittable: true
-         lifetime: 40
-         speed: 4 
-         damage: 50
+         lifetime: 20
+         speed: 3.4 
+         damage: 30
           }
     }
 ]
