@@ -10,7 +10,7 @@ type: flying
 flying: true
 lowAltitude: true
 faceTarget: true
-shadowElevation: 0.2
+shadowElevation: 0.1
 drag: 0.1
 speed: 2.0
 rotateSpeed: 3.5
@@ -27,7 +27,7 @@ weapons: [
         name: helios-rotor
         reload: 20
         x: 0
-        y: 2
+        y: 2.5
         shootX: 0
         shootY: 0
         recoil: 0
@@ -73,25 +73,24 @@ weapons: [
     }
     {
         name: helias-weapon
-        reload: 40
-        x: 5
-        y: 5
+        reload: 50
+        x: 3.75
+        y: 4
         shootX: 0
         shootY: 3
-        recoil: 2
+        recoil: 1
         shootSound: shootMissile
         ejectEffect: casing1
         predictTarget: true
         useAttackRange: true
         alternate: true
         inaccuracy: 20
-        layerOffset: -0.01
         top: false
         mirror: true
         rotate: false
         shoot: {
-            shots: 3
-            shotDelay: 7
+            shots: 2
+            shotDelay: 10
         }
         bullet: {
          type: MissileBulletType
@@ -104,8 +103,9 @@ weapons: [
          splashDamage: 20
          splashDamageRadius: 20
          pierceBuilding: false
-         hitEffect: flakExplosion
-         despawnEffect: flakExplosion
+         hitEffect: explosion
+         despawnEffect: explosion
+         trailEffect: none
          hittable: true
          lifetime: 25
          speed: 3.4 
