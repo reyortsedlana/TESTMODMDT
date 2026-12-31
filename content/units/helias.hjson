@@ -48,7 +48,7 @@ weapons: [
         bullet: {
           shootEffect: none
           splashDamage: 10
-          splashDamageRadius: 16
+          splashDamageRadius: 9
           pierceBuilding: true
           hitEffect: none
           despawnEffect: none
@@ -86,16 +86,17 @@ weapons: [
         alternate: true
         inaccuracy: 20
         top: false
+        layerOffset: -0.001
         mirror: true
         rotate: false
         shoot: {
             shots: 2
-            shotDelay: 10
+            shotDelay: 15
         }
         bullet: {
          type: MissileBulletType
-         width: 5
-         height: 7
+         width: 4
+         height: 6
          homingPower: 0.1
          homingDelay: 10
          homingRange: 40

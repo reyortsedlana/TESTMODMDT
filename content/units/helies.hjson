@@ -22,3 +22,101 @@ databaseTag: air-unit
 itemCapacity: 40
 loopSound: loopDifferential
 loopSoundVolume: 1.5
+weapons: [
+    {
+        name: helies-rotor
+        reload: 20
+        x: 0
+        y: 6
+        shootX: 0
+        shootY: 0
+        recoil: 0
+        shootSound: none
+        ejectEffect: none
+        alwaysShooting: true
+        controllable: false
+        aiControllable: false
+        autoTarget: false
+        predictTarget: false
+        useAttackRange: false
+        alternate: false
+        showStatSprite: false
+        display: false
+        top: true
+        mirror: false
+        rotate: false
+        bullet: {
+          shootEffect: none
+          splashDamage: 15
+          splashDamageRadius: 13
+          pierceBuilding: true
+          hitEffect: none
+          despawnEffect: none
+          smokeEffect: none
+          hittable: false
+          knockback: 1.5
+          lifetime: 1
+          damage: 8
+          }
+        parts: [
+          {
+            x: 0
+            y: 0
+            moveRot: 500
+            type: regionPart
+            progress: reload
+            outline: false
+            suffix: -blur
+            layer: 116
+          }
+       ]
+    }
+    {
+        name: helios-rotor
+        reload: 20
+        x: 0
+        y: -8.25
+        shootX: 0
+        shootY: 0
+        recoil: 0
+        shootSound: none
+        ejectEffect: none
+        alwaysShooting: true
+        controllable: false
+        aiControllable: false
+        autoTarget: false
+        predictTarget: false
+        useAttackRange: false
+        alternate: false
+        showStatSprite: false
+        display: false
+        top: true
+        mirror: false
+        rotate: false
+        bullet: {
+          shootEffect: none
+          splashDamage: 12
+          splashDamageRadius: 9
+          pierceBuilding: true
+          hitEffect: none
+          despawnEffect: none
+          smokeEffect: none
+          hittable: false
+          knockback: 1.5
+          lifetime: 1
+          damage: 5
+          }
+        parts: [
+          {
+            x: 0
+            y: 0
+            moveRot: -500
+            type: regionPart
+            progress: reload
+            outline: false
+            suffix: -blur
+            layer: 116
+          }
+       ]
+    }
+]
